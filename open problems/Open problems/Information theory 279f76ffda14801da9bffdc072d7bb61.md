@@ -1,0 +1,44 @@
+# Information theory
+
+- Updates:
+    - Non shannon inequalities arise from taking all joint distributions and marginalizing
+    - If we have all non-shannon inequalities, everything not forbidden is possible
+- Start from the joint distrbution
+    - what are the assumptions we want to make?
+    - what are desirable properties? And what do we need to assume about the joint distribution to achieve that
+- When can you deterministically extract a variable for mutual information/conditional entropy terms?
+- Natural latents:
+    - [Natural latents details](Information%20theory/Natural%20latents%20details%202c8f76ffda14803a8706f5980ac8d9cd.md)
+    - [Open Problem: Stochastic → Deterministic Natural Latents](Information%20theory/Open%20Problem%20Stochastic%20%E2%86%92%20Deterministic%20Natural%20La%20336f76ffda1480bdac94deca6ad1e16c.md)
+    - Conditional natural latents
+    - Redundancy lattice for retrieval
+        - Formalize this in terms of information bottleneck/sampling variables
+        - Maximal redund
+    - Mediation as maximizing sum of channel capacity
+        - Maximizing sum of mutual information= Minimizing conditional complexity
+        - Joint conditional complexity bounds sum of conditional complexity (nonnegativity of conditional mutual info), conditional independence implies maximality of sum
+- DIB & natural latents
+    - Mediation and sum of mutual info
+    - Min entropy: Conditional entropy/ mutual info  & joint conditional entropy
+- What are the things you get to vary?
+    - Vary the probability distribution
+    - Construct new random variables
+    - Add new variables that were originally marginalized over
+    - Resampling via graphical models/Conditioning
+    - Optimization against mutual information
+    - Universal/Existential (relation with optimization/what does it imply)
+    - Assumptions on conditional entropy
+    - The partition view from measure theory & operations on partition (e.g. partial merging, conditioning)
+- What do we want to know:
+    - Bounds on KL/mutual information terms
+    - Existence/universality of certain variables
+- Redundancy lattice:
+    - What can we say about the hierarchy/existence results?
+- What properties are desirable?
+    - Redunds/retrievability$\to$ low conditional entropy implies mediation from anything else
+    - Mediation/predictability
+    - Translatability
+    - Some form of optimization
+- Causality related:
+    - Structured observations
+    - Dynamic bayesian network and active learning given dynamic bayesian networks

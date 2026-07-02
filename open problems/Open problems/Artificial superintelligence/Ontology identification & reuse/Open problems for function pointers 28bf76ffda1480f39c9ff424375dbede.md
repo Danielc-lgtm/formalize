@@ -1,0 +1,21 @@
+# Open problems for function pointers
+
+- Universality: Anything that minimizes description and time complexity can be represented as function pointer
+- Theorems on function pointer and function body as redundant information on output vs input side (Passing info via function pointer needs to single out function body)
+- Use this to study counterfactuals
+- [Unifying information bottleneck and causal parent formulation](Unifying%20information%20bottleneck%20and%20causal%20parent%20%20295f76ffda14804d8f94ce83aab60951.md)
+- What is the result of information bottleneck:
+    - If we lump data together: Kolmogorov complexity of singling out a hypotheses
+    - switch-else branch: Zero complexity
+    - Success regime: Varying hypotheses/Input really changes what type of info you need, info is much smaller than that required to single out a hypotheses
+- Single decomposition of function pointers that’s valid for all time bounds (continuity)?
+- Concrete example that guarantees decomposition
+- Function pointer corresponds to conditional independence?
+- The relation between fixed relative to input and varying with input
+- Implementational:
+    - Simulate TM: Special symbol for current position+ shift left right, recursion
+    - Bottom line: Lambda calc has finite transition rules
+    - Stack based argument passing (newest info first)
+    - Unbounded function state, finite reduction rules/FSA
+    - Main idea of register machine is storing of computational state, for us each function call is deterministic, we can replicate it with caching
+    - Any “intermediate result” is stored in the “function state”

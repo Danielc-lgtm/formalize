@@ -1,0 +1,66 @@
+# Computational uncertainty
+
+- Starting point: Time & complexity bounded probability distributions
+    - General laws on derivative of time & KL divergence (decomposition of empirical vs computational uncertainty)
+    - (Constant complexity bound on ground truth?)
+- [Thoughts on connections](Computational%20uncertainty/Thoughts%20on%20connections%2030df76ffda1480118122f5be581c76ac.md)
+- Logical depth & compositionality:
+    - Conditional probability distributions given certain intermediate states
+    - Optimal approximator given constraints(or distribution) on inputs
+        - For instance (program, output) pair that is actually correct
+    - Closing the inferential distiance as reducing computational uncertainty
+        - Justification of function pointers (As time constraint=recursion depth grows, you get to compute intermediate states with more depth)
+        - Function pointers not accessing random bits → Useful intermediate results
+        - What are the laws governing composition of intermediate outputs?
+- Parallel tapes and correlation (independent vs correlated logical facts)
+- [Increasing logical depth](Computational%20uncertainty/Increasing%20logical%20depth%202caf76ffda148017b615df6369c25905.md)
+- Connection to [Information-theoretic emergence of continuity](../Information-theoretic%20emergence%20of%20continuity%20279f76ffda1480f2941dc0f47d2a0ea3.md)
+    - [Shrinking semimeasure](Computational%20uncertainty/Shrinking%20semimeasure%2030ef76ffda14809f9743ca3643679851.md)
+    - Define intermediate states so that varying them varies the distribution continuously
+    - Same with parameters
+    - This is how you go from AIT to continuous math
+- Connection to meta-learning:
+    - You have these components that vary continuously with output
+    - These components are generated through intermediate inputs, whose distribution vary continuously
+    - Recursive generation of components through the lens of continuity
+- Self-reference:
+    - You could have an approximation that simply runs a program and approximates the result
+    - Suppose that the turing machine can access random bits
+    - You can model yourself running a program (perhaps with tighter time bound)
+    - For [Implementation](Implementation%20279f76ffda148067be70cdc9af918fce.md), the random bits have a pointer that can be referenced with code
+- Approximate logical depth
+    - Approximation maps programs → distribution of outputs
+    - Conditioning: (Program 1, Output 1)+ Program 2 → Output 2
+    - Two sampling methods:
+        - Sample Output 1 according probability → Maximize expected accuracy
+        - Otherwise include the random bits as part of the input (which reduces to program and actual output)
+- Logical counterfactuals
+    - Suppose that we have a logical statement to be proved
+    - (Approximator, proposition, random bit, output) as input for conditioning
+    - Good approximator approximates this well
+    - Key point:
+        - If you condition on the wrong things, it won’t go well
+        - But approximation of truth is a different program than truth
+- Self-trust and tiling
+    - We have a policy and a world
+    - The world can make function call to policy and vice versa
+    - The policy is an approximator that can estimate outcomes
+    - With self-reference, the policy is only allowed to condition on actual computational results (approximation would include random bit and time bound)
+    - Optimal policy returns optimal distribution of actions
+        - Conditioning on itself returning an action approximately → Optimal policy make use of that information efficiently
+        - You might employ FixDT to repeatedly condition on yourself while biasing towards good actions (or return logically deep side information)
+        - The random bits represent the information that led you to the output (which can be resampled)
+- Functional decision theory
+    - Check for equivalence with function calls to yourself, then use CDT
+- Logical counterfactual mugging:
+    - An approximator that returns an action given a time bound
+    - Taking the bet is straightforward given a distribution of programs you could play
+- Learning an optimal approximator
+    - You can actually run the program for longer and approximate it
+    - In the process of approximation, you change your own program but not the original
+    - But you can take your own program and repeat (always represent the change)
+    - (Include performance algorithm as side information→ Deference is optimal)
+- Lobian cooperation
+    - Probabilistic bias towards good actions
+    - The random bits distinguish it from actual result (so there’s a degree of freedom)
+    - The reason why this doesn’t always work is because you have distribution over programs and not a single program (otherwise it’s still argmax)

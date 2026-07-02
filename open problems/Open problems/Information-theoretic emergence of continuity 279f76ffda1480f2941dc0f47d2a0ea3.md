@@ -1,0 +1,59 @@
+# Information-theoretic emergence of continuity
+
+Key words: Mixture of geometry, information theory, probability, analysis, control and optimization
+
+- metric on states from conditional distribution
+    - Endowed with a geometry, assign metric to each point on the field by minimizing expected distance after transition
+        - [Shrinking measure](Information-theoretic%20emergence%20of%20continuity/Formalization%20ideas/Shrinking%20measure%202f3f76ffda1480f4967ed718084a63ac.md)
+        - Similar states casts similar predictions in any particular direction
+- Open problems
+    - Higher order derivatives as synergistic information
+    - What are the implications of markov blankets
+    - Derive all of differential geometry from this starting point (generalized continuum hypothesis)
+        - Regularity from renormalization (Convolution with large overlap)
+        - [Formalization ideas](Information-theoretic%20emergence%20of%20continuity/Formalization%20ideas%202f2f76ffda148077a953ffea312c3227.md)
+    - Continuous approximation $\to$ Interpolations across probability distributions
+    - Implications on optimization at a distance
+    - Implications on abstractions and conserved quantities
+        - Locality $\implies$ don’t depend on synergistic info across markov blankets
+    - Temporal inference
+        - How to recover the time dimension if we initially treat it symetrically with space?
+        - Special relativity as subjective time in the lagrangian description
+    - Unifying eulerian and lagrangian description: Could we derive what the “particles” are starting from (eulerian) field theory alone (using our information theoretic interpretation)? What are random walks on a field?
+        - What does it mean for an object to persist through time?
+    - Geometry of influence defined by conditional distribution? (Deriving the Riemannian metric from variation)
+    - Conservation of expectation?
+    - Decomposition of mutual information
+        - PDE implies determinism → decompose the influence of derivatives vs the point itself
+        - Pointwise: It’s a state with “low variance”
+    - Modularity implies ring/modules/vector embeddings? Can we always decompose into direction/influence?
+        - Modularity as the opposite of synergistic information?
+        - Linearity implies gaussianity of far away conditional distribution?
+    - Origin of energy functionals: (Neighboring) states that are likely to co-exist induce more similar distributions-> are closer together according to our metric. This might explain why gradient penalty terms are common in lagrangian mech/free energy minimization/gradient flows
+    - Algorithmic thermodynamics: Actually reducing entropy via programs
+    - Causality in fields/When does synergy occur?
+    - What is a rigid body/generalized symmetries?
+        - Persistence implies smoothness: It could be the case that your current level contains a lot of synergy which cancels out, but that means there’s a coarse-grained level that is smooth
+        - On the right coarse-grained level, transport the object
+    - Briding AIT and continuous mathematics
+    - Connection with statistical mechanics
+    - Agency related topics: Self-replication, sensing, instances of the same type of object as transformations, control, science and active learning, locality, universal constructor, boundaries
+    - Connection to computational uncertainty: Similarity of distribution conditional on abstraction, Random bits also gives similar predictions
+        - Functions between conditional distributions route through continuous embeddings
+    - What is quantum mechanics in this framework?
+    - Connection to optimal transport: How does shrinking measure transform under measure preserving functions
+    - Connection to shifting structures and generalized functions: The variables I’m looking for has a random location (how does an agent locate an object)
+- Connection with algorithmic thermodynamics
+    - Macrostate montone in spacetime (inclusion=postfix)
+    - Any computable function corresponds to a prefix
+- Dynamic bayesian networks:
+    - Approximation of graphical structure with probability distribution conditional particular states
+    - Continuity of conditional distribution w.r.t KL implies continuity w.r.t approximation error
+    - Synergistic info of control variable
+    - Field theoretic version of dynamic bayesian network(second-order variables are inside the markov blanket)
+        - Is riemmanian geometry universal?
+    - Do variables always form a hierarchy of control? How can we discover this hierarchy if we just have a joint distribution at the start?
+    - How do we do science/active learning?
+    - Learning/updates (equivalent of message passing but also changing attention?)
+    - Planning in DBN
+    - Decomposition of influence & attention (vector embeddings)

@@ -1,0 +1,42 @@
+# Natural latents details
+
+- Latent variables defined as maximal redunds over redundancy lattice
+- Recursiveness:
+    - Extended redundancy lattice that includes latent variables
+- Context dependence:
+    - Extended redundancy lattice valued elements (each variable has parents which determines redundancy lattice element)
+    - Entropy represents uncertainty over structures
+    - DAG specified variable depedence
+        - (Sum of) entropy bound while maximizing sum of mutual info?
+- Information bottleneck
+    - Mediator maximizes sum of mutual information
+    - Maximal redund minimizes entropy
+    - [Minimal mediator](Natural%20latents%20details/Minimal%20mediator%202c9f76ffda148045add1e38297f70d58.md)
+    - [Maximum redund=Maxmal redund](Natural%20latents%20details/Maximum%20redund=Maxmal%20redund%202d9f76ffda148024b394ce7f24f647ee.md)
+- Generalized functions
+    - Repeated, context-dependent queries on input variables that fully determines a variable (as a trace)
+    - We have the set of all valid traces, and we have an ordering relation based on the containment of traces
+    - [Generalized functions](Natural%20latents%20details/Generalized%20functions%202c8f76ffda148015a707f708cdf6300c.md)
+- Noise variables for approximate determinism:
+    - Just make it some deterministic function of subset of input, include noise in all subsets
+- Hypothesis as variables $\to$ Each hypothesis has an input set and output set
+    - Generate complete list of variables available to all hypothesis
+    - Each hypothesis/output variable can select subset, distinction of latent variables favored under information bottleneck
+        - Minimize entropy of subset
+    - Maximize sum of mutual information
+- Where does sharing/convergence lie?
+    - Redundancy over both subsets of agents
+    - Both agents make use of that variable
+    - Does optimal factorization constrain the shared representation of all agents?
+        - Minimal redundant mediator
+        - Mediation $\implies$Minimal redundant mediator is a subset
+            - Mediation $\implies$ naturally satisfied when maximizing conditional mutual info
+            - Mediation under restriction $\implies$We can fully identify the trace of latent variable within the input
+        - Also holds for contingency?
+- Proof ideas:
+    - Entropy of latent variable can only be reduced via redundancy lattice
+    - If mediator exists, it will be selected to maximize sum of mutual information by both agents
+    - Retrievable from input, relevant for outputs
+- The significance
+    - We have one convergent decomposition of latent variables
+    - All agents route through subsets of this decomposition

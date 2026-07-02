@@ -1,0 +1,40 @@
+# Shrinking measure
+
+- Minimum separation distance that shrinks
+- Formalization
+    - Define as minimum distance
+    - You can coarse grain states together (given particular minimum volume/measure that shrinks), ordinal consistency
+    - Limit of volume(of all unit balls) as well as limit for each point exists
+    - Minimize (maximum) expected distance given adversarially chosen point
+    - Direction emerge out of compositional probability structure
+- Recovering real numbers
+    - For every pair of distinct real number, there exists an $\epsilon$ that separates them
+    - Either they’re mapped to the same state or different states
+        - By ordinality, if they’re in different states we’re done
+    - Mapped to the same coarse-grained state
+        - For every epsilon & measure size, there exists a maximum number of points/size of measure in an open ball
+        - “Mixed state” implies adverarially chosen point can transition to far away points
+- Existence
+    - the minimal distance always shrinks, depending on order of sequence we can reduce the distance arbitrarily
+    - Limit of volume equals measure→ Open ball matches measure of coarse graining
+- Countable/finite state
+    - Enrich it with distribution over states
+    - Transition probabilities→ Rate matrix (coarse-graining induced continuity)
+    - Morphed according to transition probabilities: Disjoint invariant sets can have arbitrarily long distance
+    - Otherwise we can perturb distributions to ensure connectedness
+    - Probability shrinks with time → we can assign larger distance to lower probability (riemannian metric)?
+- Generalizing to PDEs
+    - Markov blanket → Single point is marginal distribution, derivative gives neighbor info which can be used to deduce remaining neighbor
+    - Shrink the distance/time between discrete neighbors (bundling= delay embedding yields separation as space shrinks)
+        - Bundling as fixed space fitting more vars
+        - Obstacle: kolmogorov implies high probability transitions are infinitesimally close
+        - Temperature field
+        - [Why does derivatives vary smoothly relative to each other in PDE](Shrinking%20measure/Why%20does%20derivatives%20vary%20smoothly%20relative%20to%20eac%202fef76ffda1480888375e33fc9acb911.md)
+- Riemannian metric
+    - Riemannian metric defines arc length
+    - We want expected distance to scale with arc length along any given direction
+    - For the minkowski metric, this means that when we move in the speed of light, there is no internal experience of time (no displacement)
+- Derivatives:
+    - There’s overlap in derivatives in opposite direction
+    - Directional derivatives defined to line up with basis
+    - Addition commutes: add two values on a point → similar neighborhoods

@@ -1,0 +1,28 @@
+# Formalization ideas
+
+- 
+    - Assignment that minimizes variation along any direction while maintaining identifiability
+    - Kolmogorov continuity theorem implies neighbor difference shrinks
+    - Assignment=Expectation-predictable amount that may continuously depend on value (the main way that assignment can be changed is through distribution)
+        - Predictability comes from doob
+        - Continuity implies predictable component shrinks
+    - Identifiability→ Validity of epsilon ball coarse graining
+    - (Is this invariant under uncertainty over initial conditions?)
+    - Markov+Kolmogorov gives maximum possible entropy, less variation→ more mutual info
+        - Exponential distribution maximizes entropy given expectation constraints
+        - Continuous modifications are indistinguishable
+- Labelling and isomorphism
+    - Isomorphism preserve joint distributions
+        - Agreement under overlap
+    - Sequence of (optimal) embedding on one neighborhood
+    - Embedding on the rest of the space based on isomorphism
+        - [Shrinking measure](Formalization%20ideas/Shrinking%20measure%202f3f76ffda1480f4967ed718084a63ac.md)
+    - Regularity should fix embeddings
+- Higher order derivatives=synergistic information
+    - An axis is a sequence of variables where you apply the same rules (to the rest of the markov blanket) to derive the neighbor
+- Actual difference between state is an affine function of similarity (homogenous pde has expectation 0)
+- Scaling:
+    - Divide distance and difference by constant
+- Renormalization
+    - Bundling procedure that preserves markov blankets
+    - Does it lead to the same equation?
